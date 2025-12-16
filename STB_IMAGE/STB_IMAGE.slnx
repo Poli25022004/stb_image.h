@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="STB_IMAGE.vcxproj" Id="73644091-e9cf-4003-b5bd-45e97cd8603a" />
+</Solution>
